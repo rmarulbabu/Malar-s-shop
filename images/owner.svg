@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200" role="img" aria-label="Owner portrait placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#efe7db"/>
+      <stop offset="1" stop-color="#ddd0bd"/>
+    </linearGradient>
+    <linearGradient id="fig" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9a689"/>
+      <stop offset="1" stop-color="#8f7c5f"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1200" fill="url(#bg)"/>
+  <g fill="url(#fig)">
+    <circle cx="450" cy="430" r="180"/>
+    <path d="M170 1200c0-190 125-340 280-340s280 150 280 340z"/>
+  </g>
+  <text x="450" y="1120" font-family="Georgia, serif" font-size="34" fill="#6b5b41" text-anchor="middle" opacity="0.75">owner.jpg — replace</text>
+</svg>
