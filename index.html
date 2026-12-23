@@ -3,306 +3,293 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <!-- ============================================================= -->
-  <!--  ⭐ SHOP INFORMATION                                           -->
-  <!--  Updated for the current storefront branding.                 -->
-  <!-- ============================================================= -->
-
-  <title>மலர் கடை | தமிழ்நாடு</title>
-  <meta name="description" content="மலர் கடை — உங்கள் அன்றாட தேவைகளுக்கான நம்பிக்கையான உள்ளூர் கடை." />
-  <meta name="theme-color" content="#f7f1e6" />
-
-  <!-- Open Graph -->
-  <meta property="og:type" content="business.business" />
-  <meta property="og:title" content="மலர் கடை | தமிழ்நாடு" />
-  <meta property="og:description" content="மலர் கடை — உங்கள் அன்றாட தேவைகளுக்கான நம்பிக்கையான உள்ளூர் கடை." />
+  <title>மலர் கடை | Malar Kadai — மளிகை பொருட்கள் வீட்டிற்கே டெலிவரி | திருச்சி</title>
+  <meta name="description" content="மலர் கடை, திருச்சி — 2010 முதல் நம்பிக்கையான மளிகை கடை. அரிசி, எண்ணெய், மசாலா, சிற்றுண்டி வீட்டிற்கே டெலிவரி. WhatsApp-ல் ஆர்டர் செய்யுங்கள். ₹499-க்கு மேல் இலவச டெலிவரி." />
+  <meta name="theme-color" content="#1e5c3a" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="மலர் கடை | Malar Kadai — திருச்சி" />
+  <meta property="og:description" content="நம்பிக்கையுடன் பல ஆண்டுகளாக உங்கள் அன்றாட தேவைகளுக்காக. WhatsApp-ல் ஆர்டர், வீட்டிற்கே டெலிவரி." />
   <meta property="og:image" content="images/malar1.png" />
   <meta property="og:locale" content="ta_IN" />
-
-  <!-- Fonts: Tamil (Noto Serif/Sans Tamil) + English (Inter) -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231e5c3a'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='%23f5b921' font-family='sans-serif' font-weight='bold'%3E%E0%AE%AE%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+Tamil:wght@400;500;600&family=Noto+Serif+Tamil:wght@500;600;700&display=swap" rel="stylesheet" />
-
-  <link rel="icon" type="image/png" href="images/malar1.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Catamaran:wght@500;600;700;800&family=Mukta+Malar:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
-
-  <!-- Local business structured data (edit values to match the real shop) -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "GroceryStore",
-    "name": "மலர் கடை",
-    "image": "images/malar1.png",
-    "description": "மலர் கடை — உங்கள் அன்றாட தேவைகளுக்கான நம்பிக்கையான உள்ளூர் கடை.",
-    "founder": { "@type": "Person", "name": "மலர்" },
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "திருச்சி, தமிழ்நாடு",
-      "addressLocality": "தமிழ்நாடு",
-      "addressCountry": "IN"
-    },
-    "telephone": "+919876543210",
-    "openingHours": "Mo-Su 07:00-21:00"
-  }
+  {"@context":"https://schema.org","@type":"GroceryStore","name":"மலர் கடை (Malar Kadai)",
+   "description":"திருச்சியில் 2010 முதல் நம்பிக்கையான மளிகை கடை. WhatsApp ஆர்டர், வீட்டு டெலிவரி.",
+   "founder":{"@type":"Person","name":"மலர்"},
+   "address":{"@type":"PostalAddress","addressLocality":"திருச்சி","addressRegion":"தமிழ்நாடு","addressCountry":"IN"},
+   "openingHours":"Mo-Su 07:00-21:00","priceRange":"₹"}
   </script>
 </head>
+<body>
+<a class="skip-link" href="#products">பொருட்களுக்கு செல்க</a>
 
-<!-- Edit contact actions here (used by all Call / WhatsApp / Directions buttons) -->
-<body
-  data-phone="+919876543210"
-  data-whatsapp="919876543210"
-  data-maps="https://www.google.com/maps/search/?api=1&query=திருச்சி+தமிழ்நாடு">
+<!-- Offer strip -->
+<div class="offer-strip">🎉 ₹499-க்கு மேல் <strong>இலவச டெலிவரி</strong> • Free delivery above ₹499 • தினமும் காலை 7 – இரவு 9</div>
 
-  <a class="skip-link" href="#main">உள்ளடக்கத்திற்கு செல்க</a>
-
-  <!-- ============================ NAV ============================ -->
-  <header class="nav" id="nav">
-    <div class="container nav__inner">
-      <a href="#hero" class="brand" aria-label="மலர் கடை — முகப்பு">
-        <span class="brand__mark">க</span>
-        <span class="brand__name">மலர் கடை</span>
-      </a>
-
-      <nav class="nav__links" id="navLinks" aria-label="முதன்மை வழிசெலுத்தல்">
-        <a href="#hero">முகப்பு</a>
-        <a href="#about">எங்களை பற்றி</a>
-        <a href="#products">எங்கள் பொருட்கள்</a>
-        <a href="#gallery">புகைப்படங்கள்</a>
-        <a href="#location">எங்களை அணுக</a>
-        <a href="#contact" class="btn btn--sm btn--solid js-call">📞 தொடர்பு கொள்ள</a>
-      </nav>
-
-      <button class="nav__toggle" id="navToggle" aria-label="பட்டியலை திற" aria-expanded="false" aria-controls="navLinks">
+<!-- Nav -->
+<header class="nav" id="nav">
+  <div class="container nav__inner">
+    <a href="#hero" class="brand" aria-label="மலர் கடை முகப்பு">
+      <span class="brand__mark">ம</span>
+      <span class="brand__text"><strong>மலர் கடை</strong><small>MALAR KADAI • திருச்சி</small></span>
+    </a>
+    <nav class="nav__links" id="navLinks" aria-label="முதன்மை வழிசெலுத்தல்">
+      <a href="#products">பொருட்கள்</a>
+      <a href="#offers">சலுகைகள்</a>
+      <a href="#about">எங்களை பற்றி</a>
+      <a href="#reviews">வாடிக்கையாளர் கருத்து</a>
+      <a href="#location">இடம் &amp; நேரம்</a>
+      <a href="#" class="btn btn--sm btn--call js-call">📞 அழைக்க</a>
+    </nav>
+    <div class="nav__actions">
+      <button class="cart-btn js-cart-btn" aria-label="கூடை திற">
+        🧺 <span class="cart-btn__label">கூடை</span>
+        <span class="cart-count js-cart-count" hidden>0</span>
+      </button>
+      <button class="nav__toggle" id="navToggle" aria-label="பட்டியல்" aria-expanded="false" aria-controls="navLinks">
         <span></span><span></span><span></span>
       </button>
     </div>
-  </header>
-  <div class="nav__scrim" id="navScrim" hidden></div>
+  </div>
+</header>
+<div class="scrim" id="navScrim" hidden></div>
 
-  <main id="main">
-
-    <!-- ============================ HERO ============================ -->
-    <section class="hero" id="hero">
-      <div class="container hero__inner">
-        <div class="hero__text">
-          <p class="hero__label reveal">எங்கள் கடை • எங்கள் குடும்பம்</p>
-          <h1 class="hero__name reveal" data-delay="1">மலர்</h1>
-          <p class="hero__shop reveal" data-delay="2">மலர் கடை</p>
-          <p class="hero__desc reveal" data-delay="3">
-            நம்பிக்கையுடன் பல ஆண்டுகளாக உங்கள் அன்றாட தேவைகளுக்காக.
-          </p>
-          <div class="hero__actions reveal" data-delay="4">
-            <a href="#location" class="btn btn--solid">எங்களை சந்திக்கவும்</a>
-            <a href="#" class="btn btn--ghost js-whatsapp">வாட்ஸ்அப் செய்யவும்</a>
-          </div>
+<main>
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="container hero__inner">
+      <div class="hero__text reveal">
+        <p class="hero__label">🌼 எங்கள் கடை • எங்கள் குடும்பம் • 2010 முதல்</p>
+        <h1>மலர் கடை</h1>
+        <p class="hero__tag">நம்பிக்கையுடன் பல ஆண்டுகளாக உங்கள் அன்றாட தேவைகளுக்காக.</p>
+        <p class="hero__sub">அரிசி, எண்ணெய், மசாலா முதல் சிற்றுண்டி வரை — WhatsApp-ல் ஆர்டர் செய்யுங்கள், வீட்டிற்கே கொண்டு வருகிறோம். <span>Order on WhatsApp, home delivery.</span></p>
+        <div class="hero__actions">
+          <a href="#products" class="btn btn--solid">🛍️ பொருட்கள் பார்க்க</a>
+          <a href="#" class="btn btn--wa js-whatsapp">💬 WhatsApp ஆர்டர்</a>
         </div>
-
-        <div class="hero__portrait reveal-img">
-          <div class="hero__portrait-frame">
-            <img src="images/malar1.png" alt="மலர் — மலர் கடை உரிமையாளர்" width="900" height="1200" />
-          </div>
-          <span class="hero__portrait-badge">மலர் கடை</span>
-        </div>
+        <ul class="hero__trust">
+          <li>⭐ 15 ஆண்டுகள் நம்பிக்கை</li><li>🚚 வீட்டு டெலிவரி</li><li>💰 நேர்மையான விலை</li>
+        </ul>
       </div>
-    </section>
-
-    <!-- ============================ ABOUT OWNER ============================ -->
-    <section class="section about" id="about">
-      <div class="container about__inner">
-        <div class="about__media reveal-img">
-          <img src="images/malar1.png" alt="மலர் தனது கடையில்" width="900" height="1200" loading="lazy" />
-        </div>
-        <div class="about__text reveal">
-          <p class="eyebrow">எங்களை பற்றி</p>
-          <h2 class="section__title">எங்கள் கடையின் பின்னால் இருக்கும் மனிதர்</h2>
-          <p class="about__owner-name">மலர்</p>
-          <p>
-            இந்த கடை ஒரு வியாபாரம் மட்டுமல்ல. எங்கள் குடும்பத்தின் உழைப்பையும்,
-            வாடிக்கையாளர்களின் நம்பிக்கையையும் தாங்கி நிற்கும் ஒரு சிறிய பயணம்.
-          </p>
-          <p>
-            மலர் அவர்கள் 2010 முதல் இந்த ஊரின் மக்களுக்கு சேவை செய்து வருகிறார்.
-            ஒவ்வொரு வாடிக்கையாளரையும் குடும்பமாகவே பார்க்கும் அந்த அன்பே எங்கள்
-            கடையின் அடித்தளம்.
-          </p>
-          <ul class="about__values">
-            <li><strong>15 ஆண்டுகள்</strong><span>அனுபவமும் நம்பிக்கையும்</span></li>
-            <li><strong>உள்ளூர் சேவை</strong><span>எங்கள் சமூகத்துடன்</span></li>
-            <li><strong>தரமான பொருட்கள்</strong><span>நேர்மையான விலையில்</span></li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================ SHOP STORY ============================ -->
-    <section class="section story" id="story">
-      <div class="container">
-        <div class="story__head reveal">
-          <p class="eyebrow">எங்கள் கதை</p>
-          <h2 class="section__title section__title--center">ஒரு சிறிய கடை... ஒரு பெரிய நம்பிக்கை</h2>
-        </div>
-        <ol class="timeline">
-          <li class="timeline__item reveal">
-            <span class="timeline__year">[STARTING YEAR]</span>
-            <h3>எங்கள் பயணம் தொடங்கிய நாள்</h3>
-            <p>ஒரு சிறிய கனவோடு, இந்த ஊரின் மூலையில் எங்கள் கடை திறக்கப்பட்டது.</p>
-          </li>
-          <li class="timeline__item reveal" data-delay="1">
-            <span class="timeline__year">வளர்ச்சி</span>
-            <h3>வாடிக்கையாளர்களுடன் வளர்ந்த ஆண்டுகள்</h3>
-            <p>உங்கள் நம்பிக்கையே எங்களை ஆண்டுதோறும் வளர வைத்தது.</p>
-          </li>
-          <li class="timeline__item reveal" data-delay="2">
-            <span class="timeline__year">இன்று</span>
-            <h3>இன்றும் அதே நம்பிக்கையுடன்</h3>
-            <p>அதே அன்பு, அதே தரம், அதே நேர்மையுடன் உங்கள் சேவையில்.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- ============================ PRODUCTS / CATEGORIES ============================ -->
-    <section class="section products" id="products">
-      <div class="container">
-        <div class="story__head reveal">
-          <p class="eyebrow">எங்கள் பொருட்கள்</p>
-          <h2 class="section__title section__title--center">கடையில் கிடைக்கும் பொருட்கள்</h2>
-        </div>
-        <div class="cards">
-          <article class="card reveal">
-            <div class="card__img"><img src="images/cat-grocery.svg" alt="மளிகைப் பொருட்கள்" loading="lazy" /></div>
-            <div class="card__body"><h3>🥫 மளிகைப் பொருட்கள்</h3><p>அரிசி, பருப்பு, எண்ணெய் உள்ளிட்ட அன்றாட மளிகை.</p></div>
-          </article>
-          <article class="card reveal" data-delay="1">
-            <div class="card__img"><img src="images/cat-snacks.svg" alt="Snacks and biscuits" loading="lazy" /></div>
-            <div class="card__body"><h3>🍪 Snacks &amp; Biscuits</h3><p>குழந்தைகளுக்கும் விருந்தினருக்கும் பிடித்த சிற்றுண்டி.</p></div>
-          </article>
-          <article class="card reveal" data-delay="2">
-            <div class="card__img"><img src="images/cat-beverages.svg" alt="பானங்கள்" loading="lazy" /></div>
-            <div class="card__body"><h3>🥤 பானங்கள்</h3><p>தேநீர், காபி, குளிர்பானங்கள் மற்றும் பலவும்.</p></div>
-          </article>
-          <article class="card reveal">
-            <div class="card__img"><img src="images/cat-personal.svg" alt="Personal care products" loading="lazy" /></div>
-            <div class="card__body"><h3>🧴 Personal Care</h3><p>சோப்பு, ஷாம்பூ மற்றும் அன்றாட பராமரிப்பு பொருட்கள்.</p></div>
-          </article>
-          <article class="card reveal" data-delay="1">
-            <div class="card__img"><img src="images/cat-household.svg" alt="Household essentials" loading="lazy" /></div>
-            <div class="card__body"><h3>🧼 Household Essentials</h3><p>வீட்டு சுத்தம் மற்றும் அத்தியாவசிய பொருட்கள்.</p></div>
-          </article>
-          <article class="card reveal" data-delay="2">
-            <div class="card__img"><img src="images/cat-stationery.svg" alt="Stationery items" loading="lazy" /></div>
-            <div class="card__body"><h3>📚 Stationery</h3><p>மாணவர்களுக்கான புத்தகங்கள், பேனா மற்றும் எழுதுபொருட்கள்.</p></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================ GALLERY ============================ -->
-    <section class="section gallery" id="gallery">
-      <div class="container">
-        <div class="story__head reveal">
-          <p class="eyebrow">புகைப்படங்கள்</p>
-          <h2 class="section__title section__title--center">எங்கள் கடையின் காட்சிகள்</h2>
-        </div>
-        <div class="masonry" id="masonry">
-          <button class="masonry__item reveal" data-full="images/malar1.png"><img src="images/malar1.png" alt="உரிமையாளர் புகைப்படம்" loading="lazy" /></button>
-          <button class="masonry__item reveal" data-full="images/malar.png"><img src="images/malar.png" alt="கடையின் வெளிப்புறம்" loading="lazy" /></button>
-          <button class="masonry__item reveal" data-full="images/malar1.png"><img src="images/malar1.png" alt="கடையின் உட்புறம்" loading="lazy" /></button>
-          <button class="masonry__item reveal" data-full="images/malar.png"><img src="images/malar.png" alt="பொருட்கள் அடுக்கு" loading="lazy" /></button>
-          <button class="masonry__item reveal" data-full="images/malar1.png"><img src="images/malar1.png" alt="கடை காட்சி 1" loading="lazy" /></button>
-          <button class="masonry__item reveal" data-full="images/malar.png"><img src="images/malar.png" alt="கடை காட்சி 2" loading="lazy" /></button>
-          <button class="masonry__item reveal" data-full="images/malar1.png"><img src="images/malar1.png" alt="கடை காட்சி 3" loading="lazy" /></button>
-          <button class="masonry__item reveal" data-full="images/malar.png"><img src="images/malar.png" alt="கடை காட்சி 4" loading="lazy" /></button>
-          <button class="masonry__item reveal" data-full="images/malar1.png"><img src="images/malar1.png" alt="கடை காட்சி 5" loading="lazy" /></button>
-          <button class="masonry__item reveal" data-full="images/malar.png"><img src="images/malar.png" alt="கடை காட்சி 6" loading="lazy" /></button>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================ LOCATION ============================ -->
-    <section class="section location" id="location">
-      <div class="container location__inner">
-        <div class="location__text reveal">
-          <p class="eyebrow">எங்களை அணுக</p>
-          <h2 class="section__title">எங்களை எங்கே காணலாம்?</h2>
-          <ul class="location__list">
-            <li><span class="location__ico">📍</span><div><strong>முகவரி</strong><p>திருச்சி, தமிழ்நாடு</p></div></li>
-            <li><span class="location__ico">🕐</span><div><strong>நேரம்</strong><p>தினமும் காலை 7:00 முதல் இரவு 9:00 வரை</p></div></li>
-            <li><span class="location__ico">📞</span><div><strong>தொலைபேசி</strong><p>+91 98765 43210</p></div></li>
-          </ul>
-          <a href="#" class="btn btn--solid js-maps">Google Maps — வழி காண்க</a>
-        </div>
-        <div class="location__map reveal-img">
-          <iframe
-            title="மலர் கடை — வரைபடம்"
-            src="https://www.google.com/maps?q=திருச்சி%20தமிழ்நாடு&output=embed"
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade"
-            allowfullscreen></iframe>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================ CONTACT CTA ============================ -->
-    <section class="section contact" id="contact">
-      <div class="container contact__inner reveal">
-        <h2 class="contact__title">உங்கள் அருகிலுள்ள நம்பிக்கையான கடை</h2>
-        <p class="contact__sub">எங்களை நேரில் சந்திக்க வாருங்கள்.</p>
-        <div class="contact__actions">
-          <a href="#" class="btn btn--solid js-call">📞 அழைக்கவும்</a>
-          <a href="#" class="btn btn--ghost-light js-whatsapp">💬 WhatsApp</a>
-          <a href="#" class="btn btn--ghost-light js-maps">📍 வழி காண்க</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <nav class="mobile-nav" aria-label="மொபைல் வழிசெலுத்தல்">
-    <a href="#hero" class="mobile-nav__item"><span>🏠</span><span>முகப்பு</span></a>
-    <a href="#products" class="mobile-nav__item"><span>🛍️</span><span>பொருட்கள்</span></a>
-    <a href="#gallery" class="mobile-nav__item"><span>📷</span><span>புகைப்படங்கள்</span></a>
-    <a href="#contact" class="mobile-nav__item"><span>📞</span><span>தொடர்பு</span></a>
-  </nav>
-
-  <!-- ============================ FOOTER ============================ -->
-  <footer class="footer">
-    <div class="container footer__inner">
-      <div class="footer__brand">
-        <span class="brand__mark">க</span>
-        <p class="footer__shop">மலர் கடை</p>
-        <p class="footer__owner">மலர்</p>
-        <p class="footer__thanks">உங்கள் நம்பிக்கைக்கு நன்றி.</p>
-      </div>
-      <nav class="footer__links" aria-label="அடிக்குறிப்பு வழிசெலுத்தல்">
-        <a href="#hero">முகப்பு</a>
-        <a href="#about">எங்களை பற்றி</a>
-        <a href="#products">பொருட்கள்</a>
-        <a href="#gallery">புகைப்படங்கள்</a>
-        <a href="#contact">தொடர்பு</a>
-      </nav>
-      <div class="footer__contact">
-        <p>📍 திருச்சி, தமிழ்நாடு</p>
-        <p>📞 +91 98765 43210</p>
-        <div class="footer__social">
-          <a href="#" aria-label="Facebook">Facebook</a>
-          <a href="#" aria-label="Instagram">Instagram</a>
-          <a href="#" class="js-whatsapp" aria-label="WhatsApp">WhatsApp</a>
-        </div>
+      <div class="hero__portrait reveal">
+        <img src="images/malar1.png" alt="மலர் — மலர் கடை உரிமையாளர்" width="900" height="1200" />
+        <span class="hero__badge">மலர் அம்மா<br><small>உரிமையாளர் • Owner</small></span>
       </div>
     </div>
-    <p class="footer__copy">© <span id="year">2026</span> மலர் கடை. All Rights Reserved.</p>
-  </footer>
+  </section>
 
-  <!-- ============================ LIGHTBOX ============================ -->
-  <div class="lightbox" id="lightbox" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="புகைப்பட காட்சி">
-    <button class="lightbox__close" id="lightboxClose" aria-label="மூடு">&times;</button>
-    <button class="lightbox__nav lightbox__prev" id="lightboxPrev" aria-label="முந்தையது">&#8249;</button>
-    <img class="lightbox__img" id="lightboxImg" src="" alt="" />
-    <button class="lightbox__nav lightbox__next" id="lightboxNext" aria-label="அடுத்தது">&#8250;</button>
+  <!-- Today's offers -->
+  <section class="offers" id="offers">
+    <div class="container">
+      <div class="offers__grid">
+        <article class="offer reveal"><span class="offer__icon">🚚</span><div><strong>இலவச டெலிவரி</strong><p>₹499-க்கு மேல் ஆர்டர் செய்தால்</p><small>FREE delivery above ₹499</small></div></article>
+        <article class="offer reveal"><span class="offer__icon">🌾</span><div><strong>பொன்னி அரிசி 25kg</strong><p>₹1,850 → <b>₹1,599</b> மட்டும்</p><small>Save ₹251 today</small></div></article>
+        <article class="offer reveal"><span class="offer__icon">🫒</span><div><strong>செக்கு கடலை எண்ணெய்</strong><p>1 லிட்டர் <b>₹240</b> (MRP ₹280)</p><small>Cold-pressed, fresh stock</small></div></article>
+        <article class="offer reveal"><span class="offer__icon">💬</span><div><strong>WhatsApp ஆர்டர்</strong><p>பட்டியல் அனுப்புங்கள், போதும்</p><small>Cash / UPI on delivery</small></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="section" id="categories">
+    <div class="container">
+      <p class="eyebrow reveal">பிரிவுகள் • Categories</p>
+      <h2 class="section__title reveal">என்ன வேண்டும்?</h2>
+      <div class="tiles reveal" id="catTiles"></div>
+    </div>
+  </section>
+
+  <!-- Bestsellers -->
+  <section class="section section--alt" id="bestsellers">
+    <div class="container">
+      <p class="eyebrow reveal">⭐ அதிகம் விற்பனையாகும் • Bestsellers</p>
+      <h2 class="section__title reveal">எங்கள் வாடிக்கையாளர்கள் விரும்புவது</h2>
+      <div class="pgrid" id="bestGrid"></div>
+    </div>
+  </section>
+
+  <!-- Catalog -->
+  <section class="section" id="products">
+    <div class="container">
+      <p class="eyebrow reveal">எங்கள் பொருட்கள் • Our Products</p>
+      <h2 class="section__title reveal">கடையில் கிடைக்கும் பொருட்கள்</h2>
+      <div class="toolbar reveal">
+        <label class="search">🔍
+          <input id="searchInput" type="search" placeholder="தேடுங்கள்… அரிசி / rice / oil" aria-label="பொருள் தேடல்" />
+        </label>
+        <label class="sort">வரிசை
+          <select id="sortSelect" aria-label="வரிசைப்படுத்து">
+            <option value="popular">பிரபலமானவை</option>
+            <option value="price-asc">விலை: குறைவு → அதிகம்</option>
+            <option value="price-desc">விலை: அதிகம் → குறைவு</option>
+          </select>
+        </label>
+        <span class="result-count" id="resultCount"></span>
+      </div>
+      <div class="chips reveal" id="catChips"></div>
+      <div class="pgrid" id="productGrid"></div>
+      <p class="catalog-note">பட்டியலில் இல்லாத பொருள் வேண்டுமா? WhatsApp-ல் கேளுங்கள் — கடையில் இருந்தால் கொண்டு வருகிறோம். <span>Can't find something? Ask us on WhatsApp.</span></p>
+    </div>
+  </section>
+
+  <!-- Why us -->
+  <section class="section section--green" id="why">
+    <div class="container">
+      <p class="eyebrow eyebrow--light reveal">ஏன் மலர் கடை? • Why us</p>
+      <h2 class="section__title section__title--light reveal">அக்கம் பக்கத்து கடை, குடும்பத்து அன்பு</h2>
+      <div class="why__grid">
+        <article class="why reveal"><span>🚚</span><h3>வீட்டு டெலிவரி</h3><p>அருகிலுள்ள பகுதிகளுக்கு அதே நாள் டெலிவரி. ₹499-க்கு மேல் இலவசம்.</p><small>Same-day home delivery nearby</small></article>
+        <article class="why reveal"><span>🌿</span><h3>புதிய சரக்கு</h3><p>தினமும் புது சரக்கு, தரம் பார்த்து தேர்ந்தெடுக்கிறோம்.</p><small>Fresh stock, quality checked</small></article>
+        <article class="why reveal"><span>💰</span><h3>நேர்மையான விலை</h3><p>MRP-க்கு கீழே விலை, மறைமுக கட்டணம் இல்லை.</p><small>Fair prices below MRP</small></article>
+        <article class="why reveal"><span>🤝</span><h3>நம்பிக்கை</h3><p>2010 முதல் இந்த ஊர் மக்களின் நம்பிக்கை. மாதக் கணக்கு வசதியும் உண்டு.</p><small>Trusted since 2010 • Monthly account</small></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / owner -->
+  <section class="section" id="about">
+    <div class="container about__inner">
+      <div class="about__media reveal"><img src="images/malar.png" alt="மலர் கடை" loading="lazy" /></div>
+      <div class="about__text reveal">
+        <p class="eyebrow">எங்களை பற்றி • About us</p>
+        <h2 class="section__title">ஒரு சிறிய கடை… ஒரு பெரிய நம்பிக்கை</h2>
+        <p>இந்த கடை ஒரு வியாபாரம் மட்டுமல்ல. எங்கள் குடும்பத்தின் உழைப்பையும், வாடிக்கையாளர்களின் நம்பிக்கையையும் தாங்கி நிற்கும் ஒரு சிறிய பயணம்.</p>
+        <p>மலர் அவர்கள் <strong>2010 முதல்</strong> இந்த ஊரின் மக்களுக்கு சேவை செய்து வருகிறார். ஒவ்வொரு வாடிக்கையாளரையும் குடும்பமாகவே பார்க்கும் அந்த அன்பே எங்கள் கடையின் அடித்தளம்.</p>
+        <ul class="about__values">
+          <li><strong>15+ ஆண்டுகள்</strong><span>அனுபவமும் நம்பிக்கையும்</span></li>
+          <li><strong>உள்ளூர் சேவை</strong><span>எங்கள் சமூகத்துடன்</span></li>
+          <li><strong>தரமான பொருட்கள்</strong><span>நேர்மையான விலையில்</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section section--alt" id="reviews">
+    <div class="container">
+      <p class="eyebrow reveal">வாடிக்கையாளர் கருத்து • Reviews</p>
+      <h2 class="section__title reveal">எங்கள் வாடிக்கையாளர்கள் சொல்வது</h2>
+      <div class="reviews__grid">
+        <figure class="review reveal"><div class="review__stars">★★★★★</div>
+          <blockquote>“பத்து வருஷமா இந்த கடைலதான் மளிகை வாங்குறேன். மலர் அக்கா தரம் பார்த்து கொடுப்பாங்க, விலையும் நியாயம்.”</blockquote>
+          <figcaption><strong>செல்வி அம்மா</strong><span>அருகிலுள்ள குடியிருப்பு</span></figcaption></figure>
+        <figure class="review reveal"><div class="review__stars">★★★★★</div>
+          <blockquote>“WhatsApp-ல பட்டியல் அனுப்பினா சாயங்காலமே வீட்டுக்கு வந்துரும். வேலைக்கு போறவங்களுக்கு ரொம்ப வசதி.”</blockquote>
+          <figcaption><strong>ரமேஷ் குமார்</strong><span>வழக்கமான வாடிக்கையாளர்</span></figcaption></figure>
+        <figure class="review reveal"><div class="review__stars">★★★★★</div>
+          <blockquote>“செக்கு கடலை எண்ணெய் இங்க வாங்கினதுல இருந்து வேற எங்கயும் வாங்குறதில்ல. சுவையே தனி!”</blockquote>
+          <figcaption><strong>பிரியா</strong><span>வீட்டு சமையல் ஆர்வலர்</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container faq__wrap">
+      <p class="eyebrow reveal">கேள்விகள் • FAQ</p>
+      <h2 class="section__title reveal">அடிக்கடி கேட்கப்படும் கேள்விகள்</h2>
+      <div class="faq reveal">
+        <div class="faq__item"><button class="faq__q" aria-expanded="false">எப்படி ஆர்டர் செய்வது? <span>How to order?</span></button>
+          <div class="faq__a"><p>இந்த பக்கத்தில் பொருட்களை கூடையில் சேர்த்து, "WhatsApp-ல் ஆர்டர்" பட்டனை அழுத்துங்கள். உங்கள் பட்டியல் நேரடியாக எங்கள் WhatsApp-க்கு வரும். அல்லது நேரடியாக அழைக்கலாம்.</p></div></div>
+        <div class="faq__item"><button class="faq__q" aria-expanded="false">டெலிவரி கட்டணம் எவ்வளவு? <span>Delivery charge?</span></button>
+          <div class="faq__a"><p>₹499-க்கு மேல் ஆர்டர் செய்தால் இலவச டெலிவரி. அதற்கு கீழ் ₹30 கட்டணம். அருகிலுள்ள பகுதிகளுக்கு அதே நாள் டெலிவரி.</p></div></div>
+        <div class="faq__item"><button class="faq__q" aria-expanded="false">பணம் எப்படி செலுத்துவது? <span>Payment?</span></button>
+          <div class="faq__a"><p>பொருள் வந்த பிறகு பணம் (Cash) அல்லது UPI (GPay/PhonePe) மூலம் செலுத்தலாம். வழக்கமான வாடிக்கையாளர்களுக்கு மாதக் கணக்கு வசதியும் உண்டு.</p></div></div>
+        <div class="faq__item"><button class="faq__q" aria-expanded="false">கடை நேரம் என்ன? <span>Shop timings?</span></button>
+          <div class="faq__a"><p>தினமும் காலை 7:00 முதல் இரவு 9:00 வரை திறந்திருக்கும். ஞாயிற்றுக்கிழமையும் உண்டு.</p></div></div>
+        <div class="faq__item"><button class="faq__q" aria-expanded="false">பட்டியலில் இல்லாத பொருள் கிடைக்குமா? <span>Items not listed?</span></button>
+          <div class="faq__a"><p>கண்டிப்பாக கேளுங்கள்! கடையில் பல பொருட்கள் உள்ளன. WhatsApp-ல் கேட்டால் இருப்பு சொல்லி அனுப்புகிறோம்.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Location -->
+  <section class="section section--alt" id="location">
+    <div class="container location__inner">
+      <div class="reveal">
+        <p class="eyebrow">எங்களை அணுக • Visit us</p>
+        <h2 class="section__title">எங்களை எங்கே காணலாம்?</h2>
+        <ul class="location__list">
+          <li><span>📍</span><div><strong>முகவரி • Address</strong><p>மலர் கடை, திருச்சி, தமிழ்நாடு</p></div></li>
+          <li><span>🕐</span><div><strong>நேரம் • Timings</strong><p>தினமும் காலை 7:00 – இரவு 9:00<br><small>Open all days, 7 AM – 9 PM</small></p></div></li>
+          <li><span>📞</span><div><strong>தொலைபேசி • Phone / WhatsApp</strong><p class="js-phone-text">+91 98765 43210</p></div></li>
+        </ul>
+        <div class="hero__actions">
+          <a href="#" class="btn btn--solid js-maps">📍 வழி காண்க (Directions)</a>
+          <a href="#" class="btn btn--wa js-whatsapp">💬 WhatsApp</a>
+        </div>
+      </div>
+      <div class="location__map reveal">
+        <iframe title="மலர் கடை வரைபடம்" src="https://www.google.com/maps?q=Trichy%20Tamil%20Nadu&output=embed"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div>
+      <p class="footer__shop">🌼 மலர் கடை</p>
+      <p>உங்கள் நம்பிக்கைக்கு நன்றி.<br><span>Thank you for trusting us since 2010.</span></p>
+    </div>
+    <nav class="footer__links" aria-label="அடிக்குறிப்பு">
+      <a href="#products">பொருட்கள்</a><a href="#offers">சலுகைகள்</a>
+      <a href="#about">எங்களை பற்றி</a><a href="#faq">கேள்விகள்</a><a href="#location">இடம்</a>
+    </nav>
+    <div class="footer__contact">
+      <p>📍 திருச்சி, தமிழ்நாடு</p>
+      <p>📞 <span class="js-phone-text">+91 98765 43210</span></p>
+      <p>🕐 தினமும் 7 AM – 9 PM</p>
+    </div>
   </div>
+  <p class="footer__copy">© <span id="year">2026</span> மலர் கடை (Malar Kadai). All rights reserved.</p>
+</footer>
 
-  <script src="script.js"></script>
+<!-- Mobile sticky bar -->
+<nav class="mobile-bar" aria-label="மொபைல் செயல்கள்">
+  <a href="#" class="mobile-bar__item js-call"><span>📞</span>அழைக்க</a>
+  <a href="#" class="mobile-bar__item mobile-bar__item--wa js-whatsapp"><span>💬</span>WhatsApp</a>
+  <button class="mobile-bar__item js-cart-btn"><span>🧺</span>கூடை
+    <span class="cart-count js-cart-count" hidden>0</span></button>
+</nav>
+
+<!-- Cart drawer -->
+<div class="scrim" id="drawerScrim" hidden></div>
+<aside class="drawer" id="cartDrawer" aria-label="உங்கள் கூடை">
+  <header class="drawer__head">
+    <h2>🧺 உங்கள் கூடை <small>Your Cart</small></h2>
+    <button id="cartClose" aria-label="மூடு">✕</button>
+  </header>
+  <div class="drawer__free">
+    <p id="freeMsg"></p>
+    <div class="free-track"><div class="free-fill" id="freeBar"></div></div>
+  </div>
+  <div class="drawer__items" id="cartItems"></div>
+  <div class="drawer__foot">
+    <dl class="totals">
+      <div><dt>பொருட்கள் மொத்தம்</dt><dd id="cartSubtotal">₹0</dd></div>
+      <div class="totals__save"><dt>உங்கள் சேமிப்பு (Savings)</dt><dd id="cartSavings">₹0</dd></div>
+      <div><dt>டெலிவரி</dt><dd id="cartDelivery">—</dd></div>
+      <div class="totals__grand"><dt>மொத்தம்</dt><dd id="cartGrand">₹0</dd></div>
+    </dl>
+    <form class="checkout" onsubmit="return false">
+      <input id="custName" type="text" placeholder="உங்கள் பெயர் (Your name) *" autocomplete="name" />
+      <textarea id="custAddr" rows="2" placeholder="டெலிவரி முகவரி (Delivery address) *"></textarea>
+      <input id="custNote" type="text" placeholder="குறிப்பு இருந்தால் (Note, optional)" />
+      <button class="btn btn--wa btn--block" id="checkoutBtn">💬 WhatsApp-ல் ஆர்டர் செய்</button>
+      <p class="checkout__note">பணம் பொருள் வந்த பிறகு — Cash / UPI on delivery</p>
+    </form>
+  </div>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
 </body>
 </html>

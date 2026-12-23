@@ -1,39 +1,50 @@
-# மலர் கடை (Malar Shop)
+# மலர் கடை (Malar Kadai)
 
-A Tamil local grocery shop website — a warm, mobile-friendly single-page site for a neighbourhood store in Tamil Nadu, with product categories, a photo gallery, WhatsApp ordering links and Google Maps directions.
+A real, usable Tamil grocery (kirana) shop website — product catalog, cart and WhatsApp ordering, in a warm cream / deep-green / marigold design. Static site: plain HTML/CSS/JS, no build step, deployable on Vercel or GitHub Pages.
 
-## Features
+**Live features**
 
-- Tamil-first content with English accents (Noto Sans/Serif Tamil fonts)
-- Product category cards: grocery, snacks, beverages, personal care, household, stationery
-- Photo gallery with lightbox (prev/next navigation)
-- Call and WhatsApp order buttons (phone number set via `data-phone` / `data-whatsapp` attributes on `<body>`)
-- Embedded Google Map and directions link
-- Scroll-reveal animations and sticky mobile navigation
+- 🛍️ **28-product catalog** across 7 categories (rice & grains, oils & ghee, spices, snacks, beverages, household, personal care) with Tamil + English names, ₹ prices, MRP strikethrough + % OFF badges, and unit options (500g / 1kg / 5kg…)
+- 🔍 **Search** (Tamil or English), **category filter** chips + tiles, **sort by price**, bestsellers section
+- 🧺 **Cart drawer** — add/remove, quantity +/−, savings vs MRP, free-delivery progress bar (free above ₹499, else ₹30), cart saved in `localStorage`
+- 💬 **WhatsApp checkout** — name/address form builds a formatted order message (items, quantities, totals, savings, delivery) and opens `wa.me`
+- 📞 Call + Google Maps directions buttons, sticky mobile bottom bar (Call / WhatsApp / Cart with count)
+- 🌼 Hero with owner photo, today's offers, why-us, owner story (since 2010), testimonials, FAQ accordion, timings & location with map embed
+- Tamil-first UI (Catamaran + Mukta Malar fonts) with English labels, mobile-first responsive, SEO/OG meta + GroceryStore structured data
 
-## Tech Stack
+## ⚠️ Before going live — change the phone number
 
-- HTML5, CSS3, vanilla JavaScript
-- Google Fonts, Google Maps embed
+The phone/WhatsApp number is a **placeholder** (`919876543210`). Change it in **one place** — the `SHOP` settings block at the top of `script.js`:
 
-## Run Locally
-
-Open `index.html` in a browser, or serve the folder:
-
-```bash
-npx serve .
+```js
+const SHOP = {
+  phone: "919876543210",     // ← கடையின் உண்மையான எண் / real number (91 + 10 digits)
+  whatsapp: "919876543210",  // ← WhatsApp எண்
+  ...
+};
 ```
 
-Before going live, replace the placeholder phone/WhatsApp number in `index.html` (`data-phone` / `data-whatsapp`) with the shop's real number.
+Every Call, WhatsApp and order button updates automatically. Also update the real address/timings in `index.html` (Location section + map embed) if they differ.
 
-## Project Structure
+## Editing products
+
+All products live in the `PRODUCTS` array in `script.js` — copy one block and edit name, category, image and unit prices. Free-delivery threshold and delivery fee are in the same `SHOP` block.
+
+## Run locally
+
+```bash
+python3 -m http.server 8000
+# open http://localhost:8000
+```
+
+## Structure
 
 ```
 Malar-s-shop/
-├── index.html   # Single-page site
-├── style.css    # Styles
-├── script.js    # Nav, lightbox, reveal animations, contact links
-└── images/      # Shop photos, owner illustration, category art
+├── index.html   # Page sections (hero, offers, catalog, story, FAQ, location)
+├── style.css    # Warm cream/green/marigold design system, mobile-first
+├── script.js    # SHOP settings + PRODUCTS data + cart/WhatsApp logic
+└── images/      # Owner/shop photos + category fallback art
 ```
 
 ## Author
